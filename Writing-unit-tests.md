@@ -8,6 +8,7 @@ AppendTo[$Path, FileNameJoin[{Directory[], "meta"}]];
 Needs["SARAH`"];
 Needs["FlexibleSUSY`", "FlexibleSUSY.m"];
 Needs["TestSuite`", "TestSuite.m"];
+(* 1. Load package that will be tested (in this example it's TreeMasses) *)
 Needs["TreeMasses`", "TreeMasses.m"];
 
 SARAH`SARAH[OutputDirectory] = FileNameJoin[{Directory[], "Output"}];
@@ -16,10 +17,10 @@ SARAH`SARAH[InputDirectories] = {
     ToFileName[{$sarahDir, "Models"}]
 };
 
-(* replace with an appropriate model *)
+(* 2. Load model that you want to test package at (in this example it's MSSM) *)
 Start["MSSM"];
 
-(* here write your tests *)
+(* 3. Here write your tests *)
 
 PrintTestSummary[];
 ```
