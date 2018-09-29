@@ -27,10 +27,15 @@ PrintTestSummary[];
 
 Run unit tests
 
-`make -B test/test_MRSSM_TreeMasses.m.xml`
+`make test/test_MRSSM_TreeMasses.m.xml`
 
 # Unit testing C++ code
 
 ```
 make test/name_of_cpp_file_without_extension.x
 ```
+
+# Tips and tricks
+If make doesn't recognize that the file with test changed, you can force it using `-B` option, e.g.
+
+`make -B test/test_MRSSM_TreeMasses.m.xml`
