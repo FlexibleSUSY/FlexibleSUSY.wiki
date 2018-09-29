@@ -30,3 +30,7 @@ Run unit tests
 `make -B test/test_MRSSM_TreeMasses.m.xml`
 
 # Unit testing C++ code
+
+```
+make test/name_of_cpp_file_without_extension.x
+```
