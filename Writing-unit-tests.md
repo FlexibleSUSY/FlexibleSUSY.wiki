@@ -1,6 +1,10 @@
 # Unit testing meta code
 
-First you have to configure FlexibleSUSY with `--with-optional-modules=test` option.
+First you have to configure FlexibleSUSY with `--with-optional-modules=test` option:
+
+    ./configure [...] --with-optional-modules=test
+
+A meta code unit test could look like this:
 
 ```mathematica
 AppendTo[$Path, FileNameJoin[{Directory[], "meta"}]];
