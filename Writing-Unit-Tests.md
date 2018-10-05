@@ -58,18 +58,22 @@ If make doesn't recognize that the file with test changed, you can force it usin
 
 To build an run all tests that must be re-run after source code files have been changed, run
 
-    make all-test               # compiles and runs all tests that
+```bash
+make all-test               # compiles and runs all tests that
+```
 
 To execute all tests that must be re-run after source code files have been changed, run
 
-    make execute-tests          # compiles and runs all tests
+```bash
+make execute-tests          # compiles and runs all tests
+```
 
-To execute only tests of a certain kind, run either of
+To execute only tests of a certain kind (that need to be re-run), run either of
 
 ```bash
-make execute-meta-tests     # same for all meta code tests
-make execute-compiled-tests # same for all compiled tests
-make execute-shell-tests    # same for all shell tests
+make execute-meta-tests     # execute meta code tests
+make execute-compiled-tests # execute compiled tests
+make execute-shell-tests    # execute shell tests
 ```
 
 The make targets `all-test` and `execute-tests` produce the summary file `test/test.xml`, which can be opened with any modern web browser.
@@ -78,13 +82,15 @@ The make targets `all-test` and `execute-tests` produce the summary file `test/t
 
 To delete all test output files, run
 
-    make clean-test-log         # delete all .xml and .log files
+```bash
+make clean-test-log         # delete all .xml and .log files
+```
 
 Further clean targets are:
 
 ```bash
-make clean-test             # clean everything (test executables, libraries, .xml/.log files)
+make clean-test             # clean everything (.x, .a, .so, .xml, .log)
 make clean-test-dep         # clean test dependency files (.d)
-make clean-test-lib         # clean test libraries
+make clean-test-lib         # clean test libraries (.a, .so)
 make clean-test-obj         # clean test object files (.o)
 ```
