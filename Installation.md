@@ -17,4 +17,4 @@ module load GSL
 module load Boost
 module load Eigen
 ```
-After that, follow generic instalation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
+After that, follow generic instalation instructions in the FlexibleSUSY [README](FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
