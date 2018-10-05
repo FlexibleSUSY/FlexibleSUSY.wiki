@@ -52,7 +52,7 @@ Afterwards, the test executable can be simply called like
 # Tips and tricks
 If make doesn't recognize that the file with test changed, you can force it using `-B` option, e.g.
 
-`make -B test/test_MRSSM_TreeMasses.m.xml`
+    make -B test/test_MRSSM_TreeMasses.m.xml
 
 # Running all testes of a certain type
 
@@ -71,6 +71,8 @@ make execute-meta-tests     # same for all meta code tests
 make execute-compiled-tests # same for all compiled tests
 make execute-shell-tests    # same for all shell tests
 ```
+
+The make targets `all-test` and `execute-tests` produce the summary file `test/test.xml`, which can be opened with any modern web browser.
 
 # Cleaning the test directory
 
