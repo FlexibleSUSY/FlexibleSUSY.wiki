@@ -71,3 +71,18 @@ make execute-meta-tests     # same for all meta code tests
 make execute-compiled-tests # same for all compiled tests
 make execute-shell-tests    # same for all shell tests
 ```
+
+# Cleaning the test directory
+
+To delete all test output files, run
+
+    make clean-test-log         # delete all .xml and .log files
+
+Further clean targets are:
+
+```bash
+make clean-test             # clean everything (test executables, libraries, .xml/.log files)
+make clean-test-dep         # clean test dependency files (.d)
+make clean-test-lib         # clean test libraries
+make clean-test-obj         # clean test object files (.o)
+```
