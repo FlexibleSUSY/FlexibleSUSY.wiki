@@ -54,7 +54,7 @@ If make doesn't recognize that the file with test changed, you can force it usin
 
     make -B test/test_MRSSM_TreeMasses.m.xml
 
-# Running all testes of a certain type
+# Running all tests of a certain type
 
 To build an run all tests that must be re-run after source code files have been changed, run
 
