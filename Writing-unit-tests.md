@@ -1,8 +1,10 @@
-# Unit testing meta code
+# Configure FlexibleSUSY to build and run tests
 
 First you have to configure FlexibleSUSY with `--with-optional-modules=test` option:
 
     ./configure [...] --with-optional-modules=test
+
+# Unit testing meta code
 
 A meta code unit test could look like this:
 
@@ -29,15 +31,23 @@ Start["MSSM"];
 PrintTestSummary[];
 ```
 
-Run unit tests
+One can run the unit tests by building the corresponding `make` target `.xml` file:
 
-`make test/test_MRSSM_TreeMasses.m.xml`
+    make test/test_MRSSM_TreeMasses.m.xml
+
+Alternatively, one may execute the test directly:
+
+    math -run "AppendTo[\$Path, \"./meta/\"]; Get[\"test/test_MRSSM_TreeMasses.m\"]; Quit[TestSuite\`GetNumberOfFailedTests[]]"
 
 # Unit testing C++ code
 
-```
-make test/name_of_cpp_file_without_extension.x
-```
+To build the C++ unit test, run
+
+    make test/name_of_cpp_file_without_extension.x
+
+Afterwards, the test executable can be simply called like
+
+    test/name_of_cpp_file_without_extension.x
 
 # Tips and tricks
 If make doesn't recognize that the file with test changed, you can force it using `-B` option, e.g.
