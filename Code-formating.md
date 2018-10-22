@@ -1,5 +1,10 @@
-Use clang-format to format your code.
-From the root or FlexibleSUSY directory you can call
+The C++ code in FlexibleSUSY has to be formatted according to FlexibleSUSY style guide.
+For convenience, we provide a clang-format style file, named `.clang-format`, which is present in FlexibleSUSY git repo.
+To automatically reformat a file, call
 ```
 clang-format -style=file -i file1 [file2 ...]
 ```
+from the root or FlexibleSUSY directory. Option `-style=file` instructs `clang-format` to use a `.clang-format` style file in FlexibleSUSY directory. The `-i` means the files are modified in place.
+ 
+### Known issues
+Currently clang-format incorrectly interprets meta tags, which are enclosed in a pair of `@` symbols.
