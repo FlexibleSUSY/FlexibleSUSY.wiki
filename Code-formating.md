@@ -7,4 +7,4 @@ clang-format -style=file -i file1 [file2 ...]
 from the root of FlexibleSUSY directory. Option `-style=file` instructs `clang-format` to use a `.clang-format` style file in FlexibleSUSY directory. The `-i` means the files are modified in place.
  
 ### Known issues
-Currently clang-format incorrectly interprets meta tags, which are enclosed in a pair of `@` symbols.
+Currently `clang-format` incorrectly interprets meta tags, which are enclosed in a pair of `@` symbols.
