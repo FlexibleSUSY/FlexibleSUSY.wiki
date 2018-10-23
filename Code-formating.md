@@ -8,3 +8,5 @@ from the root of FlexibleSUSY directory. Option `-style=file` instructs `clang-f
  
 ### Known issues
 Currently `clang-format` incorrectly interprets meta tags, which are enclosed in a pair of `@` symbols.
+Therefore running `clang-format` on a file containing those tags will break it.
+Fortunately, a lot of editors have an option to format only selected part of a code (see for example [Visual Studio Code](https://code.visualstudio.com/)). 
