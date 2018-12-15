@@ -18,3 +18,12 @@ module load Boost
 module load Eigen
 ```
 After that, follow generic instalation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
+
+### Linking against intel compiled LoopTools
+
+Compile `LoopTools` as
+```
+FFLAGS="-fPIC" CFLAGS="-fPIC" CXXFLAGS="-fPIC" FF=ifort CC=icc CXX=icpc ./configure
+```
+optionally, one can also add `--64 --native`.
+Configure `FlexibleSUSY` with `--enable-looptools --with-cxx=icpc --with-fc=ifort`.
