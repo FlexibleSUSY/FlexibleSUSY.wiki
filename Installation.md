@@ -8,7 +8,7 @@ To get it, execute
 ```
 module load Mathematica
 ```
-This will make avalible the most recent version of mathematica installed on Taurus.
+This will make availible the most recent version of mathematica installed on Taurus.
 
 For compilation of the C++ code, you need to load
 
