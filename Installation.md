@@ -1,8 +1,8 @@
-# Instalation of FlexibleSUSY
+# Installation of FlexibleSUSY
 
-### Instalation on Dresden's Taurus cluster
+### Installation on Dresden's Taurus cluster
 
-To use FlexibleSUSY on a Taurus cluster you first need to bring in required dependencies.
+To use FlexibleSUSY on a Taurus cluster, you first need to bring in required dependencies.
 FlexibleSUSY requires mathematica. 
 To get it, execute
 ```
@@ -17,7 +17,7 @@ module load GSL
 module load Boost
 module load Eigen
 ```
-After that, follow generic instalation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
+After that, follow generic installation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
 
 ### Linking against intel compiled LoopTools
 
