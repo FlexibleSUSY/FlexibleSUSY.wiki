@@ -8,7 +8,7 @@ To get it, execute
 ```
 module load Mathematica
 ```
-This will make availible the most recent version of mathematica installed on Taurus.
+This will make available the most recent version of mathematica installed on Taurus.
 
 For compilation of the C++ code, you need to load
 
@@ -17,7 +17,7 @@ module load GSL
 module load Boost
 module load Eigen
 ```
-After that, follow generic installation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
+After that, follow the generic installation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
 
 ### Linking against intel compiled LoopTools
 
