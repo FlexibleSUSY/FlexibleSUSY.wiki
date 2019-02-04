@@ -17,7 +17,7 @@ module load GSL
 module load Boost
 module load Eigen
 ```
-After that, follow the generic installation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README) file.
+After that, follow the generic installation instructions in the FlexibleSUSY [README](https://github.com/FlexibleSUSY/FlexibleSUSY/blob/development/README.rst) file.
 
 ### Linking against intel compiled LoopTools
 
