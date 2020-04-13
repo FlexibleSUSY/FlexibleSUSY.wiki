@@ -22,6 +22,12 @@ MathIndexToCPP[i_Integer] :=
 
 ## Case 3: Everything else
 ```mathematica
+Utils`MakeUnknownInputDefinition@MathIndexToCPP;
+```
+
+which is briefly equivalent to
+
+```mathematica
 MathIndexToCPP::nonIntInput =
 "Cannot convert a non integer index \"`1`\".";
 MathIndexToCPP[i___] := 
