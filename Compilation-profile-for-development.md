@@ -12,3 +12,7 @@ MODELS=SM
   --with-optional-modules=test \
   --with-addons=GM2Calc
 ~~~
+With some versions of `Eigen` or `boost` many warnings are generated. These can usually be deactivated using the following flags (or similar):
+~~~
+-Wall -Wextra -pedantic -Wno-deprecated-copy -Wno-unused-parameter -Wno-unused-variable
+~~~
