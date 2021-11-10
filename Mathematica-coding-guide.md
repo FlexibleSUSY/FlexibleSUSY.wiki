@@ -1,3 +1,16 @@
+# Warnings and Errors
+
+For warning strings please use:
+```wolfram
+Utils`FSFancyWarning[string];
+```
+
+For error messages please use:
+```wolfram
+sym::tag = "Some string `1`, `2`";
+Utils`AssertOrQuit[assertion, sym::tag, insertedIn1, insertedIn2, ...];
+```
+
 # Boolet profing your function
 
 Consider the function `MathIndexToCPP` that converts is supposed to convert a integral literal list index from `mathematica` to `C++`. A **naive** implementation could be
