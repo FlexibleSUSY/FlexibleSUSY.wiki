@@ -1,10 +1,20 @@
-Create documentation in HTML format (requires Doxygen):
+# Tutorials
+
+## FlexibleSUSY
+https://indico.cern.ch/event/955391/timetable/#20201105.detailed
+
+## FlexibleDecay
+https://indico.cern.ch/event/1076291/timetable/#20211126.detailed
+
+# Create documentation
+## HTML format
+(requires Doxygen)
 ```
 make doc-html
 firefox doc/html/index.html &
 ```
 
-Create documentation in PDF format:
+## PDF format
 ```
 make doc-pdf
 ```
