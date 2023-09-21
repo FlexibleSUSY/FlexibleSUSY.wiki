@@ -59,7 +59,7 @@ If make doesn't recognize that the file with test changed, you can force it usin
 To build an run all tests that must be re-run after source code files have been changed, run
 
 ```bash
-make all-test               # compiles and runs all tests that
+make all-test               # compiles and runs all tests
 ```
 
 To execute all tests that must be re-run after source code files have been changed, run
